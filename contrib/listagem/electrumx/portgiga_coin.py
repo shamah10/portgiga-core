@@ -30,7 +30,7 @@ class Portgiga(Coin):
     TX_COUNT_HEIGHT = 1
     TX_PER_BLOCK = 2
     REORG_LIMIT = 200
-    PEERS = []          # preencher com os 2+ servidores públicos
+    PEERS = ["pool.portgiga.com.br s50702 t50701"]   # 1º servidor público (02/12/2026); falta um 2º, de outra pessoa
     PEER_DEFAULT_PORTS = {'t': '50701', 's': '50702'}
 
 

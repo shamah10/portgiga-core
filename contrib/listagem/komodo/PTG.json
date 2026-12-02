@@ -23,7 +23,7 @@
     },
     "derivation_path": "m/44'/7770'",
     "sign_message_prefix": "Portgiga Signed Message:\n",
-    "_A_FAZER": "SLIP-44 7770 pedido (aguardando aprovação); electrum: 2 servidores públicos (ver ../electrumx)"
+    "_A_FAZER": "SLIP-44 7770 pedido (PR satoshilabs/slips#2109, aguardando); electrum: 1 servidor público no ar (pool.portgiga.com.br 50701/50702), falta um 2º de outra pessoa"
   },
   {
     "coin": "PTGT",

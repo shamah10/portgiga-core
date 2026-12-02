@@ -12,7 +12,7 @@ ElectrumX instalado em `~/.local/share/portgiga/electrumx-venv` (e-x 2.0.1 + ply
 Teste: `~/.local/share/portgiga/electrumx-venv/bin/python electrumx/teste_regtest.py`
 
 Falta (em ordem):
-1. Rede nova no ar + domínio → 2 servidores ElectrumX públicos com SSL (portas 50701 tcp / 50702 ssl).
+1. ~~Rede nova + domínio~~ feito. **1º ElectrumX público no ar (02/12/2026): pool.portgiga.com.br 50701 tcp / 50702 ssl** (VPS, serviço electrumx, usuário RPC restrito). Falta o 2º, de outra pessoa.
 2. ~~MESSAGE_MAGIC~~ feito ("Portgiga Signed Message:\n"). Falta pedir número SLIP-44.
 3. Testar uma troca com o binário do Komodo DeFi Framework (download precisa ser feito pelo dono).
 4. Advogado → só então o pull request no KomodoPlatform/coins (a listagem exige uma troca real concluída).
