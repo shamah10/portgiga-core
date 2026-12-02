@@ -12,7 +12,7 @@ v29.0, com rede, prova de trabalho, dificuldade e emissão próprias.
 A rede nova ainda não foi lançada: o código está aberto para quem quiser conferir, testar na regtest e rodar um nó
 quando ela entrar no ar.
 
-**PTG não é investimento.** Ninguém promete preço, lucro ou valorização.
+**PTG é moeda de valor próprio**, de troca de pessoa pra pessoa. Ninguém promete preço, lucro ou valorização.
 
 Créditos e licença
 ------------------
