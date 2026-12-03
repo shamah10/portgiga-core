@@ -149,9 +149,11 @@ public:
         assert(consensus.hashGenesisBlock == uint256{"9c263318bf10cf437221c73a86068f93a202afaad118e2a032ee7e3ba415d2b1"});
         assert(genesis.hashMerkleRoot == uint256{"11875663980e63b4a96331a9a2a6c520c35d8316d2f43507a613863817eb38fe"});
 
-        // Sem sementes de DNS por enquanto; os nós fixos entram no lançamento (plano 3).
+        // Semente de DNS (registro A para os nós públicos) e nós fixos (contrib/seeds/nodes_main.txt).
+        // Um nó novo acha a rede sozinho: tenta o DNS e, se falhar, os nós fixos após 60 s.
         vSeeds.clear();
-        vFixedSeeds.clear();
+        vSeeds.emplace_back("seed.portgiga.com.br.");
+        vFixedSeeds = std::vector<uint8_t>(std::begin(chainparams_seed_main), std::end(chainparams_seed_main));
 
         base58Prefixes[PUBKEY_ADDRESS] = std::vector<unsigned char>(1,56);
         base58Prefixes[SCRIPT_ADDRESS] = std::vector<unsigned char>(1,117);
