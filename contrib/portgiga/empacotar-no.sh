@@ -65,4 +65,4 @@ if [[ "$ALVO" == windows || "$ALVO" == todos ]]; then
   rm -rf "$T"
 fi
 
-(cd "$SAIDA" && sha256sum portgiga-no-*.tar.gz portgiga-no-*.zip 2>/dev/null > SHA256SUMS; cat SHA256SUMS)
+(cd "$SAIDA" && shopt -s nullglob && sha256sum portgiga-no-*.tar.gz portgiga-no-*.zip > SHA256SUMS && cat SHA256SUMS)
