@@ -1,20 +1,28 @@
-# Security Policy
+# Política de segurança da Portgiga
 
-## Supported Versions
+## Como reportar uma falha
 
-See our website for versions of Bitcoin Core that are currently supported with
-security updates: https://bitcoincore.org/en/lifecycle/#schedule
+**Não abra uma issue pública.** Use um destes caminhos privados:
 
-## Reporting a Vulnerability
+- o botão **"Report a vulnerability"**, na aba **Security** deste repositório;
+- ou o e-mail **seguranca@portgiga.com.br**.
 
-To report security issues send an email to security@bitcoincore.org (not for support).
+Diga o que você achou, como reproduzir e o que dá para fazer com isso.
 
-The following keys may be used to communicate sensitive information to developers:
+## O que você pode esperar
 
-| Name | Fingerprint |
-|------|-------------|
-| Pieter Wuille | 133E AC17 9436 F14A 5CF1  B794 860F EB80 4E66 9320 |
-| Michael Ford | E777 299F C265 DD04 7930  70EB 944D 35F9 AC3D B76A |
-| Ava Chow | 1528 1230 0785 C964 44D3  334D 1756 5732 E08E 5E41 |
+- Resposta em até **3 dias**.
+- Falha grave corrigida em até **7 dias**, sempre avisando você do andamento.
+- Recompensa em PTG, de **50 a 2.000 PTG** conforme a gravidade, e agradecimento público se você quiser.
+- Quem não divulga antes da correção, não mexe no saldo de outras pessoas e não derruba o servidor **não sofre nenhuma ação** da nossa parte.
 
-You can import a key by running the following command with that individual’s fingerprint: `gpg --keyserver hkps://keys.openpgp.org --recv-keys "<fingerprint>"` Ensure that you put quotes around fingerprints containing spaces.
+## Escopo
+
+- [portgiga-core](https://github.com/shamah10/portgiga-core): nó da rede (fork do Bitcoin Core v29).
+- [portgiga-pool](https://github.com/shamah10/portgiga-pool): pool e mineradores, incluindo o firmware ESP32.
+- [portgiga](https://github.com/shamah10/portgiga): painel, carteira e app.
+- Sites: portgiga.com.br, arena.portgiga.com.br e portgiga.pages.dev.
+
+Falhas no código herdado do Bitcoin Core que também afetem o Bitcoin devem ir **também** para security@bitcoincore.org.
+
+Política completa e de incidentes: https://portgiga.com.br/seguranca
